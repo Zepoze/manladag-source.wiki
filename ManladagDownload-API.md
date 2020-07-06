@@ -8,7 +8,7 @@ this instance allows you to get a lot of information about a chapter download as
 * [manga](#manga)
 * [chapter](chapter)
 * [pagesUrl](#pagesUrl)
-* [dirDownloaddir](Download)
+* [dirDownload](#dirDownload)
 ### Methods
 * start(maxRestart)
 * restart()
